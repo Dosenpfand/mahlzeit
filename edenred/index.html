@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Mahlzeit! – Edenred</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <style>
+    html, body, #map { height: 100%; margin: 0; }
+    .panel { background: #fffe; padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 6px #0004; font: 14px/1.6 system-ui, sans-serif; }
+    .panel input[type=search] { width: 100%; box-sizing: border-box; margin-bottom: 4px; }
+    .panel label { display: block; }
+    .panel input[type=range] { display: block; width: 100%; margin: 2px 0 6px; }
+    .legend { display: grid; grid-template-columns: auto auto; gap: 0 10px; margin-bottom: 6px; font-size: 12px; }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 4px; border: 1px solid #0006; }
+    .popup b { font-size: 1.1em; }
+    .popup small { color: #666; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <script src="app.js"></script>
+</body>
+</html>
